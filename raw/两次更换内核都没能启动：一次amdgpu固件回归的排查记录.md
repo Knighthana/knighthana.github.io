@@ -1,7 +1,7 @@
 ---
 title: 两次更换内核都没能启动：一次amdgpu固件回归的排查记录
 date: 2026-11-14 21:00:00
-updated: 2026-11-14 21:00:00
+updated: 2026-12-27 12:56:00
 cover: /img/cover-linux-kernel.png
 categories:
   - Seira
